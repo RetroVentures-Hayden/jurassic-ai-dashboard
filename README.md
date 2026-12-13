@@ -1,5 +1,7 @@
 # Jurassic AI Dashboard
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/retroventures_hayden)
+
 A local-first Electron desktop app for the Jurassic Park / Jurassic World franchise, combining a
 personal collection tracker with a full real-world animal encyclopedia.
 
